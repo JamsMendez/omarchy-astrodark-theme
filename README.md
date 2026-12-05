@@ -6,7 +6,7 @@ Astrodark theme for Omarchy based on [Astronvim](https://astronvim.com) themes
 
 ## Requirements
 
-Omarchy 4 or later. For Omarchy 3.x, use the `v3.8.5-legacy` tag:
+Omarchy 4.6 or later. For Omarchy 3.x, use the `v3.8.5-legacy` tag:
 
 ```bash
 git checkout v3.8.5-legacy
@@ -20,9 +20,11 @@ omarchy theme install https://github.com/JamsMendez/omarchy-astrodark-theme
 
 ## Notes
 
-Omarchy generates every app theme from `colors.toml` using the templates in `/usr/share/omarchy/default/themed/`: terminals, Hyprland, btop, Chromium, GTK, Neovim, VS Code, Helix, the keyboard backlight, the shell, and agent apps. Only the source colors, the backgrounds, the icon theme, and the previews live here.
+Omarchy generates every app theme from `colors.toml` using the templates in `/usr/share/omarchy/default/themed/`: terminals, Hyprland, btop, Chromium, GTK, Neovim, VS Code, Helix, the keyboard backlight, the shell, and agent apps. Only the source colors, the background, and the preview live here.
 
-The cursor color always follows `bright_foreground`; Omarchy has no separate cursor key.
+The boot splash, its drive-unlock prompt, the login screen, and the shutdown icon take their colors from `colors.toml`, so the theme ships no unlock images. App icons come from the icon set picked in Appearance > Icons, not from the theme.
+
+The cursor color always follows `bright_foreground`, and the selection colors derive from `selection`; Omarchy has no separate cursor or selection keys.
 
 ## Neovim
 
@@ -57,13 +59,8 @@ cp omarchy/hooks/theme-set.d/sync-herdr ~/.config/omarchy/hooks/theme-set.d/
 chmod +x ~/.config/omarchy/hooks/theme-set.d/sync-herdr
 ```
 
-Then switch themes (`omarchy-theme-set astrodark`) to apply. It works for every
-Omarchy theme with a `colors.toml`, not just this one.
+Then switch themes (`omarchy-theme-set astrodark`) to apply. It works for every Omarchy theme with a `colors.toml`, not just this one.
 
-The hook rewrites only the block between its `# >>> omarchy theme colors`
-markers, so keybindings and other herdr settings are preserved. It also comments
-out the seeded `[ui] accent = "blue"`, which would otherwise override the themed
-accent. A running herdr server is retinted via `herdr server reload-config`; no
-restart is needed.
+The hook rewrites only the block between its `# >>> omarchy theme colors` markers, so keybindings and other herdr settings are preserved. It also comments out the seeded `[ui] accent = "blue"`, which would otherwise override the themed accent. A running herdr server is retinted via `herdr server reload-config`; no restart is needed.
 
 With Glassy windows enabled (Appearance > Window Transparency), the hook keeps `panel_bg = "reset"` so the tab bar stays see-through like Omarchy's stock config. The hook runs on theme switches, so after toggling Glassy run `omarchy-theme-set astrodark` again.

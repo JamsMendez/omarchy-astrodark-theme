@@ -29,7 +29,3 @@ bright_green = "#AAE382"
 bright_cyan = "#6DE5DB"
 bright_blue = "#81DAFF"
 bright_magenta = "#FFBAFF"
-
-cursor = "#9B9FA9"
-selection_foreground = "#9B9FA9"
-selection_background = "#26343F"
