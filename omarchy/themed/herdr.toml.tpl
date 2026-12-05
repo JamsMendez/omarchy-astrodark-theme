@@ -24,7 +24,7 @@ selection_bg = "{{ muted }}"
 # Text.
 text = "{{ light_foreground }}"
 subtext0 = "{{ dark_foreground }}"
-overlay0 = "{{ muted }}"
+overlay0 = "{{ dark_foreground }}"
 overlay1 = "{{ foreground }}"
 
 # Accents. green/yellow/red drive the Done/Working/Blocked agent status
