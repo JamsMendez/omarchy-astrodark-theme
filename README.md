@@ -22,7 +22,7 @@ omarchy theme install https://github.com/JamsMendez/omarchy-astrodark-theme
 
 Omarchy generates every app theme from `colors.toml` using the templates in `/usr/share/omarchy/default/themed/`: terminals, Hyprland, btop, Chromium, GTK, Neovim, VS Code, Helix, the keyboard backlight, the shell, and agent apps. Only the source colors, the background, and the preview live here.
 
-The boot splash, its drive-unlock prompt, the login screen, and the shutdown icon take their colors from `colors.toml`, so the theme ships no unlock images. App icons come from the icon set picked in Appearance > Icons, not from the theme.
+The boot splash, its drive-unlock prompt, the login screen, and the shutdown icon take their colors from `colors.toml`, so the theme ships no unlock images. App icons come from the icon set picked in Appearance > Icons, not from the theme; the theme only colors them, with `icon_main` (green body), `icon_mark` (light details), and `icon_paper` (dark paper) instead of the blue and magenta Omarchy would derive from the palette.
 
 The cursor color always follows `bright_foreground`, and the selection colors derive from `selection`; Omarchy has no separate cursor or selection keys.
 

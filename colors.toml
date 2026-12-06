@@ -29,3 +29,8 @@ bright_green = "#AAE382"
 bright_cyan = "#6DE5DB"
 bright_blue = "#81DAFF"
 bright_magenta = "#FFBAFF"
+
+# App icon colors (Omarchy icon sets)
+icon_main = "#87C05F"
+icon_mark = "#EDEDED"
+icon_paper = "#26343F"
